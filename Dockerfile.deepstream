@@ -1,0 +1,5 @@
+FROM nvcr.io/nvidia/deepstream:8.0-triton-multiarch
+
+RUN python3 -m pip install --no-deps \
+    --target=/usr/local/lib/python3.12/dist-packages \
+    https://github.com/NVIDIA-AI-IOT/deepstream_python_apps/releases/download/v1.2.2/pyds-1.2.2-cp312-cp312-linux_x86_64.whl

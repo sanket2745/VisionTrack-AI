@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+yolo-export-env/
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Development backups
+*.backup
+*.before_*
+*.osd_test
+
+# Generated TensorRT engines
+*.engine
+
+# Test and cache files
+.pytest_cache/
+.mypy_cache/
+
+# Compiled DeepStream artifacts
+*.o
+/*.onnx
+/*.pt
+
+# TensorRT engines
+*.engine
+
+# Local test videos (large files)
+*.mp4
+
+# Generated model weights and compiled shared libraries
+*.pt
+*.so
